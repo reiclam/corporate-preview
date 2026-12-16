@@ -129,6 +129,7 @@ canvas#chart{width:100%;height:190px;display:block}
 .disc-entry h3 a{color:var(--navy)}
 .disc-entry h3 a:hover{text-decoration:underline}
 .disc-entry p{font-size:15px;color:#33322d;margin-top:6px;max-width:760px}
+.disc-entry p a{color:var(--navy);text-decoration:underline;text-underline-offset:3px}
 .disc-entry .status{margin-top:8px;font-size:13px;color:var(--sub);letter-spacing:.04em}
 .disc-entry .status strong{color:var(--navy)}
 
