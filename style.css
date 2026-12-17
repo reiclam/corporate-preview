@@ -292,3 +292,19 @@ body.home{--paper:#ffffff;--panel:#f3f5f8;--line:#d7dde6;--sub:#454b55;backgroun
   .home .card-feature .card-body{padding:24px 22px 28px}
   .home .num-cell .big{font-size:40px}
 }
+
+/* ===== リンクが見えること（2026-12-17 藤井さん指摘の同種全数対応） =====
+   本文・一覧の文字リンクは、ホバーしなくても紺色＋下線で分かる形にする。
+   ナビ・カード・ボタン型は形そのものが入口を示すため対象外。 */
+.rnews-head a,
+.biz-detail li .name a,
+.disc-entry h3 a,
+.biz6-row h3 a,
+.rnews-more a,
+.sec-head .go a,
+.more{
+  color:var(--navy);
+  text-decoration:underline;
+  text-underline-offset:3px;
+  text-decoration-thickness:1px;
+}
