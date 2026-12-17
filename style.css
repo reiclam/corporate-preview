@@ -308,3 +308,11 @@ body.home{--paper:#ffffff;--panel:#f3f5f8;--line:#d7dde6;--sub:#454b55;backgroun
   text-underline-offset:3px;
   text-decoration-thickness:1px;
 }
+
+/* 追加（2026-12-17 スマホ幅390px全数確認で発見）: 事業案内の説明文中の文字リンクも紺色＋下線 */
+.biz-detail .desc a{
+  color:var(--navy);
+  text-decoration:underline;
+  text-underline-offset:3px;
+  text-decoration-thickness:1px;
+}
